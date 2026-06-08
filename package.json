@@ -1,0 +1,34 @@
+{
+  "name": "outreach-pipeline-engine",
+  "version": "1.0.0",
+  "description": "Production-grade automated cold-outreach pipeline CLI — Ocean.io → Prospeo → Brevo",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "outreach": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": [
+    "outreach",
+    "pipeline",
+    "ocean.io",
+    "prospeo",
+    "brevo",
+    "cli",
+    "automation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.7.9",
+    "commander": "^13.1.0",
+    "dotenv": "^16.4.7",
+    "enquirer": "^2.4.1",
+    "picocolors": "^1.1.1",
+    "cli-table3": "^0.6.5",
+    "zod": "^3.24.2"
+  }
+}
